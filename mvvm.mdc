@@ -1,0 +1,23 @@
+---
+description: Best practices and conventions for Model-View-ViewModel (MVVM) architecture, focusing on separation of concerns, data binding, and maintainable code structure. These rules ensure scalable and testable MVVM applications.
+globs: "**/*.swift"
+alwaysApply: false
+---
+
+# MVVM Rules
+
+1. Keep Models focused on data and business logic only.
+2. Use ViewModels for presentation logic and state management.
+3. Keep Views thin and focused on UI presentation only.
+4. Implement proper data binding between ViewModels and Views.
+5. Use commands for user actions and operations.
+6. Implement proper error handling and user feedback.
+7. Use dependency injection for ViewModel dependencies.
+8. Follow the single responsibility principle for each component.
+9. Implement proper testing for Models and ViewModels.
+10. Use observables and reactive patterns for data updates.
+11. Avoid direct communication between Views and Models.
+12. Implement proper validation in ViewModels.
+13. Use interfaces for better testability and flexibility.
+14. Follow consistent naming conventions across the MVVM layers.
+15. Implement proper error boundaries and fallback UI.

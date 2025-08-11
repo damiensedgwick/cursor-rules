@@ -1,0 +1,27 @@
+---
+description: Best practices and conventions for Swift development, focusing on iOS, macOS, watchOS, and tvOS applications. These rules ensure maintainable, performant, and Swift-idiomatic code.
+globs: "**/*.swift"
+alwaysApply: false
+---
+
+# Swift Rules
+
+1. Use Swift's strong type system and avoid force unwrapping.
+2. Prefer value types (structs) over reference types (classes) when possible.
+3. Use optionals properly and implement safe unwrapping.
+4. Follow Swift naming conventions and use descriptive names.
+5. Use Swift's built-in error handling with do-catch blocks.
+6. Implement proper memory management and avoid retain cycles.
+7. Use Swift's generics for reusable, type-safe code.
+8. Follow Swift's protocol-oriented programming principles.
+9. Use Swift's built-in collection types and methods.
+10. Implement proper error handling and user feedback.
+11. Use Swift's built-in concurrency features (async/await).
+12. Follow Apple's Human Interface Guidelines for UI design.
+13. Use Swift's built-in testing framework (XCTest).
+14. Implement proper accessibility features.
+15. Use Swift Package Manager for dependency management.
+
+# Related Rules
+
+See mvvm.mdc for architectural best practices when structuring Swift apps with MVVM.

@@ -1,0 +1,23 @@
+---
+description: Best practices and conventions for modern JavaScript development, focusing on ES6+ features, code quality, and maintainability. These rules ensure robust and scalable JavaScript applications.
+globs: "**/*.{js,mjs,cjs}"
+alwaysApply: false
+---
+
+# JavaScript Rules
+
+1. Use ES6+ features (const, let, arrow functions, destructuring).
+2. Prefer const over let, avoid var entirely.
+3. Use template literals for string concatenation.
+4. Implement proper error handling with try-catch blocks.
+5. Use async/await instead of callbacks or promises chains.
+6. Follow consistent naming conventions (camelCase for variables/functions).
+7. Use meaningful variable and function names.
+8. Implement proper input validation and sanitization.
+9. Use modern array methods (map, filter, reduce) instead of loops.
+10. Implement proper logging and error reporting.
+11. Use modules (import/export) for code organization.
+12. Follow the single responsibility principle for functions.
+13. Implement proper testing with Jest or similar frameworks.
+14. Use ESLint and Prettier for code quality and formatting.
+15. Avoid global variables and use proper scoping.

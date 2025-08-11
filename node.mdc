@@ -1,0 +1,23 @@
+---
+description: Best practices and conventions for Node.js development, focusing on server-side JavaScript, performance, security, and maintainability. These rules ensure robust, scalable Node.js applications.
+globs: "**/*.{js,ts,mjs,cjs}"
+alwaysApply: false
+---
+
+# Node.js Rules
+
+1. Use async/await instead of callbacks or promises chains.
+2. Handle errors properly with try-catch blocks and error middleware.
+3. Use environment variables for configuration, never hardcode secrets.
+4. Implement proper logging with structured logging libraries.
+5. Use dependency injection and avoid global state.
+6. Implement rate limiting and input validation for APIs.
+7. Use connection pooling for database connections.
+8. Implement proper health checks and monitoring.
+9. Use TypeScript for better type safety and developer experience.
+10. Follow the 12-factor app methodology for configuration.
+11. Use PM2 or similar process managers for production deployments.
+12. Implement proper CORS policies for web applications.
+13. Use helmet.js for security headers and middleware.
+14. Implement request validation with Joi or similar libraries.
+15. Use clustering for CPU-intensive applications.

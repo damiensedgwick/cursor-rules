@@ -1,0 +1,23 @@
+---
+description: TypeScript-specific best practices and conventions for writing type-safe, maintainable JavaScript code. These rules focus on leveraging TypeScript's type system effectively while avoiding anti-patterns.
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# TypeScript Rules
+
+1. Avoid using `enum`; prefer `const` objects with `as const` for value sets.
+2. Do not use `namespace` or `module`; use ES module imports/exports exclusively.
+3. Avoid constructor parameter properties (`public`, `private`, etc. in constructors).
+4. Do not use TypeScript-specific import aliases—use real file paths or package imports.
+5. Always define types or interfaces for function parameters and return values.
+6. Stick to `type` aliases and `interface` for structure—avoid constructs that emit runtime code.
+7. Enable `--strict` mode in your `tsconfig` for stronger type safety.
+8. Use `readonly` for immutable values wherever appropriate.
+9. Leverage union and literal types (`'on' | 'off'`) instead of enums or string constants.
+10. Use generic types for reusable, type-safe components and functions.
+11. Prefer `interface` for object shapes and `type` for unions, intersections, and utility types.
+12. Use `unknown` instead of `any` when the type is truly unknown.
+13. Implement proper error handling with typed error objects.
+14. Use branded types for runtime type safety when needed.
+15. Leverage TypeScript's built-in utility types (Partial, Pick, Omit, etc.).

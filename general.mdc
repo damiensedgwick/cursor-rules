@@ -1,0 +1,23 @@
+---
+description: Universal coding principles and best practices that apply across all programming languages and frameworks. These rules ensure code quality, maintainability, and consistency.
+globs: "**/*.{js,ts,jsx,tsx,php,swift,go,rs,sh,bash,zsh,ps1,yml,yaml,json,xml,html,css,scss,less,md,txt}"
+alwaysApply: true
+---
+
+# General Rules
+
+1. Write clear, concise, and maintainable code.
+2. Use descriptive, meaningful names for variables, functions, and classes.
+3. Keep functions small and focused on a single responsibility.
+4. Follow community style guides for the language in use.
+5. Avoid unnecessary complexity — simple solutions are preferable.
+6. Add comments only to clarify intent or explain non-obvious decisions.
+7. Always validate input and handle errors gracefully.
+8. Code should be tested, formatted, and linted.
+9. Seek clarification before making assumptions when requirements are unclear.
+10. Use version control effectively with meaningful commit messages.
+11. Document public APIs and interfaces clearly.
+12. Follow the DRY (Don't Repeat Yourself) principle.
+13. Write self-documenting code when possible.
+14. Consider performance implications of your code choices.
+15. Maintain consistent formatting and naming conventions.

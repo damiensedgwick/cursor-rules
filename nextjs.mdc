@@ -1,0 +1,23 @@
+---
+description: Best practices and conventions for Next.js development, focusing on React-based full-stack applications, routing, performance optimization, and deployment. These rules ensure scalable and performant Next.js applications.
+globs: "**/*.{js,ts,jsx,tsx}"
+alwaysApply: false
+---
+
+# Next.js Rules
+
+1. Use the App Router for new projects (Next.js 13+).
+2. Implement proper SEO with metadata API and structured data.
+3. Use Image component for optimized image loading and performance.
+4. Implement proper error boundaries and error pages.
+5. Use dynamic imports for code splitting and lazy loading.
+6. Implement proper TypeScript types for API routes and components.
+7. Use environment variables for configuration and API keys.
+8. Implement proper authentication and authorization.
+9. Use Next.js built-in optimization features (bundling, minification).
+10. Implement proper caching strategies for static and dynamic content.
+11. Use middleware for authentication, logging, and request processing.
+12. Implement proper API route error handling and validation.
+13. Use CSS Modules or styled-components for component styling.
+14. Implement proper testing with Jest and React Testing Library.
+15. Follow Next.js deployment best practices for your hosting platform.

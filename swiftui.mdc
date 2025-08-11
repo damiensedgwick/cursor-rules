@@ -1,0 +1,27 @@
+---
+description: Best practices and conventions for SwiftUI development, focusing on declarative UI design, state management, and performance optimization. These rules ensure maintainable and performant SwiftUI applications.
+globs: "**/*.swift"
+alwaysApply: false
+---
+
+# SwiftUI Rules
+
+1. Use SwiftUI's declarative syntax and avoid imperative code.
+2. Implement proper state management with @State, @Binding, and @ObservableObject.
+3. Use SwiftUI's built-in navigation and presentation APIs.
+4. Implement proper error handling and user feedback.
+5. Use SwiftUI's built-in accessibility features.
+6. Follow Apple's Human Interface Guidelines for design consistency.
+7. Use SwiftUI's built-in animation and transition APIs.
+8. Implement proper data flow and avoid prop drilling.
+9. Use SwiftUI's built-in testing framework for UI testing.
+10. Implement proper performance optimization with lazy loading.
+11. Use SwiftUI's built-in gesture and interaction APIs.
+12. Follow SwiftUI's view lifecycle and state management principles.
+13. Use SwiftUI's built-in layout and spacing system.
+14. Implement proper error boundaries and fallback UI.
+15. Use SwiftUI's built-in preview system for rapid development.
+
+# Related Rules
+
+See mvvm.mdc for architectural best practices when structuring SwiftUI apps with MVVM.

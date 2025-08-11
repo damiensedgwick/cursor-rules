@@ -1,0 +1,23 @@
+---
+description: Best practices and conventions for Express.js web application development, focusing on middleware usage, routing, error handling, and security. These rules ensure maintainable and secure Express.js applications.
+globs: "**/*.{js,ts}"
+alwaysApply: false
+---
+
+# Express.js Rules
+
+1. Use middleware for cross-cutting concerns like logging and authentication.
+2. Implement proper error handling middleware at the end of the stack.
+3. Use environment variables for configuration and secrets.
+4. Implement request validation and sanitization.
+5. Use helmet.js for security headers.
+6. Implement rate limiting for API endpoints.
+7. Use CORS middleware appropriately for cross-origin requests.
+8. Structure routes logically and use express.Router() for modularity.
+9. Implement proper logging with structured logging libraries.
+10. Use async/await in route handlers and handle errors properly.
+11. Implement authentication and authorization middleware.
+12. Use compression middleware for response optimization.
+13. Implement proper session management and security.
+14. Use environment-specific configuration files.
+15. Follow RESTful API design principles.
