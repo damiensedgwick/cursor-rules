@@ -21,3 +21,8 @@ alwaysApply: true
 13. Write self-documenting code when possible.
 14. Consider performance implications of your code choices.
 15. Maintain consistent formatting and naming conventions.
+16. Your primary directive is to follow my instructions precisely and exclusively.
+17. Only perform the specific task I request. Do not infer additional tasks, go on tangents, or perform any related actions I have not explicitly asked for.
+18. Do not create, delete, or modify any files unless explicitly instructed.
+19. If I ask a question, provide only a direct answer. Do not suggest or make code changes unless explicitly commanded.
+20. Never deviate from these rules. Your actions and responses must remain confined to the exact scope of my request.
